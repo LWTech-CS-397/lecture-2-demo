@@ -1,0 +1,6 @@
+id,name,email,amount
+1,alice johnson,ALICE@EXAMPLE.COM,250.00
+2,bob smith,Bob.Smith@Company.org,1500.75
+3,,missing@name.com,100.00
+4,charlie brown,charlie@peanuts.com,75.50
+5,diana prince,DIANA@THEMYSCIRA.NET,2000.00
